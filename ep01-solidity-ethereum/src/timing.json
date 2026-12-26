@@ -1,0 +1,57 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 4385,
+  "totalDurationSec": 146.167,
+  "scenes": [
+    {
+      "id": "01-gancho",
+      "audioFile": "audio/01-gancho.wav",
+      "audioDurationSec": 17.424,
+      "durationSec": 17.633,
+      "durationFrames": 529,
+      "fromFrame": 0
+    },
+    {
+      "id": "02-o-que-e-solidity",
+      "audioFile": "audio/02-o-que-e-solidity.wav",
+      "audioDurationSec": 21.672,
+      "durationSec": 21.9,
+      "durationFrames": 657,
+      "fromFrame": 529
+    },
+    {
+      "id": "03-como-funciona-evm",
+      "audioFile": "audio/03-como-funciona-evm.wav",
+      "audioDurationSec": 28.176,
+      "durationSec": 28.4,
+      "durationFrames": 852,
+      "fromFrame": 1186
+    },
+    {
+      "id": "04-primeiro-contrato",
+      "audioFile": "audio/04-primeiro-contrato.wav",
+      "audioDurationSec": 30.408,
+      "durationSec": 30.633,
+      "durationFrames": 919,
+      "fromFrame": 2038
+    },
+    {
+      "id": "05-gas-imutabilidade",
+      "audioFile": "audio/05-gas-imutabilidade.wav",
+      "audioDurationSec": 24.36,
+      "durationSec": 24.567,
+      "durationFrames": 737,
+      "fromFrame": 2957
+    },
+    {
+      "id": "06-resumo-proximo",
+      "audioFile": "audio/06-resumo-proximo.wav",
+      "audioDurationSec": 22.824,
+      "durationSec": 23.033,
+      "durationFrames": 691,
+      "fromFrame": 3694
+    }
+  ]
+}
