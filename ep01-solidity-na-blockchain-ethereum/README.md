@@ -2,7 +2,7 @@
 
 Este diretorio contem o codigo em Solidity apresentado no EP 01 da playlist "Curso de Solidity do Zero: Smart Contracts na Ethereum".
 
-Video da playlist: https://youtube.com/playlist?list=PLJhIdVrlQWrQ&si=Hlm7nzIdbfhm23os
+Video da playlist: https://www.youtube.com/watch?v=DZuHhjlT_2Q&list=PLJhIdVrlQWrQ&index=2
 
 ## Arquivo
 
